@@ -1,0 +1,27 @@
+{
+  "Nora": {
+    "first": "Ciao! Io sono Nora, la postina.",
+    "back": "Ma che bello rivederti!",
+    "snow": "Oh, ciao! Hai visto che fiocchi?",
+    "wish": "Ciao, hai già scritto la tua letterina?",
+    "reply": "Ma ciao anche a te!",
+    "bag": "Ciao! Ho la borsa piena di desideri.",
+    "eve": "Tanti auguri anche a te!",
+    "onway": "La tua letterina? Passo a prenderla io!",
+    "got": "Eccola qui! La porto io a Babbo Natale.",
+    "sent": "È arrivata! Ho dato la lettera a Babbo Natale.",
+    "hello": "Ciao anche a te!"
+  },
+  "Timo": {
+    "first": "Ciao, sono Timo, il lampionaio!",
+    "back": "Ma guarda un po’ chi si rivede!",
+    "snow": "Ciao, ti piace tutta questa neve?",
+    "lights": "Buonasera! Ti piacciono le mie luci?",
+    "reply": "Oh, ma ciao anche a te!",
+    "path": "Ciao, ti faccio luce io!",
+    "eve": "Buon Natale anche a te!",
+    "oven": "Senti anche tu questo profumo di biscotti?",
+    "tree": "Ciao! L’hai vista la stella lassù?",
+    "moon": "Ehi, guarda! È spuntata la luna!"
+  }
+}

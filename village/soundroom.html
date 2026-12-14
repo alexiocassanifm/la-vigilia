@@ -1,0 +1,53 @@
+<section id="acoustic" aria-label="Ascolta i provini" hidden>
+ <div class="recordBox">
+  <header class="recordHeader">
+   <div class="wordmark"><svg aria-hidden="true"><use href="#star"/></svg><span>La Vigilia</span></div>
+   <div class="languages" role="group" id="fallbackLanguage" aria-label="Testi e voci" title="Cambia lingua (L)">
+    <button type="button" lang="it" aria-label="Italiano" data-language="it" aria-pressed="true" aria-keyshortcuts="L">Italiano</button>
+    <button type="button" lang="en" aria-label="English" data-language="en" aria-pressed="false" aria-keyshortcuts="L">English</button>
+   </div>
+  </header>
+  <div class="stageCard">
+   <figure class="performer">
+    <img alt="">
+    <figcaption><div id="profession"></div><h2></h2></figcaption>
+   </figure>
+   <div class="performance">
+    <div id="castList" role="group" aria-label="Personaggio">
+     <button data-actor="Santa" aria-pressed="true">Babbo Natale</button>
+     <button data-actor="Timo" aria-pressed="false">Timo</button>
+     <button data-actor="Nora" aria-pressed="false">Nora</button>
+    </div>
+    <div class="verseBox">
+     <div class="overline" aria-hidden="true"><i></i><svg><use href="#star"/></svg><i></i></div>
+     <p class="verse" aria-live="polite"></p>
+    </div>
+    <div class="trackBox">
+     <div class="choices" role="group" aria-label="Scegli una voce">
+      <button aria-pressed="true">Ash</button><button aria-pressed="false">Cedar</button><button aria-pressed="false">Ballad</button>
+     </div>
+     <div class="cueChoice" hidden>
+      <span id="cueNumber"></span>
+      <select aria-label="Scegli una battuta"></select>
+     </div>
+    </div>
+    <audio preload="metadata"></audio>
+    <div class="seek">
+     <span id="elapsed">0:00</span>
+     <input type="range" min="0" max="1000" value="0" aria-label="Posizione del provino">
+     <span id="length">0:00</span>
+    </div>
+    <div class="transport">
+     <button id="previous" aria-label="Precedente" aria-keyshortcuts="ArrowLeft"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5v14m14-14L9 12l10 7z"/></svg></button>
+     <button id="auditionPlay" aria-label="Riproduci" aria-keyshortcuts="Space"><svg aria-hidden="true"><use href="#playIcon"/></svg></button>
+     <button id="next" aria-label="Successiva" aria-keyshortcuts="ArrowRight"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7z"/></svg></button>
+    </div>
+   </div>
+  </div>
+  <footer>
+    <span id="recordCredit"></span>
+    <span class="desktop">Cambia lingua <kbd>L</kbd></span>
+  </footer>
+  <p class="device" hidden>Per la passeggiata in 3D serve un browser con WebGL 2 e accelerazione grafica attiva.</p>
+ </div>
+</section>

@@ -1,0 +1,544 @@
+#acoustic {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  align-items: safe center;
+  justify-items: center;
+  overflow: auto;
+  background: radial-gradient(ellipse at 18% 42%, #234253 0%, #132638 49%, #081423 92%);
+  padding: max(24px, env(safe-area-inset-top)) max(25px, env(safe-area-inset-right))
+    max(22px, env(safe-area-inset-bottom)) max(25px, env(safe-area-inset-left));
+  --paper: #ffefd6;
+  --accent: #edcd8b;
+  --stroke: #fedc9c45;
+}
+.recordBox {
+  width: min(1076px, 100%);
+  min-width: 0;
+}
+.recordHeader,
+.recordBox footer,
+.wordmark,
+.recordBox footer > span {
+  display: flex;
+  align-items: center;
+}
+.recordHeader,
+.recordBox footer {
+  justify-content: space-between;
+}
+.recordHeader {
+  margin-bottom: 26px;
+}
+.wordmark {
+  gap: 12px;
+  color: var(--paper);
+  font: 400 36px/0.99 var(--serif);
+  letter-spacing: -0.04em;
+}
+.wordmark svg {
+  color: var(--accent);
+  height: 34px;
+  width: 34px;
+}
+.recordBox footer {
+  gap: 12px;
+  padding: 20px 2px 0;
+  color: #d4dfeb;
+  font-size: 13px;
+  font-weight: 420;
+}
+.recordBox footer > span {
+  gap: 9px;
+}
+.recordBox footer kbd {
+  height: 22px;
+  border-color: #ffe2ae60;
+}
+.stageCard {
+  display: grid;
+  grid-template-columns: 1.04fr 1fr;
+  border-radius: 20px;
+  border: 1px solid var(--stroke);
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(125deg, #203748, #0a1726 86%);
+  box-shadow: 0 28px 47px #020a1552;
+}
+.performer {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+}
+.performer img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 43%;
+}
+.performer figcaption {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: start;
+  padding: 32px 38px;
+  gap: 8px;
+  color: var(--paper);
+  background: linear-gradient(0deg, #060e1af5, #06102291 17%, transparent 42%);
+  text-shadow: 0 2px 14px #000b;
+}
+#profession {
+  font-size: 11px;
+  letter-spacing: 0.21em;
+  text-transform: uppercase;
+  font-weight: 650;
+  color: #ffdd9e;
+}
+#acoustic h2 {
+  margin: 0;
+  font: 400 clamp(45px, 5.3vw, 65px)/1.02 var(--serif);
+  letter-spacing: -0.045em;
+}
+.performance {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  min-height: clamp(398px, 48vw, 494px);
+  min-width: 0;
+  padding: 36px clamp(23px, 3vw, 41px) 32px;
+}
+#castList {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border-bottom: 1px solid var(--stroke);
+}
+#castList button {
+  padding: 0 3px 17px;
+  font-size: 16px;
+  font-weight: 550;
+  min-height: 38px;
+  color: #dfebf7c9;
+  white-space: nowrap;
+  position: relative;
+}
+#castList button[aria-pressed='true'] {
+  color: var(--accent);
+}
+#castList button[aria-pressed='true']:after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  height: 2px;
+  left: 0;
+  right: 0;
+  border-radius: 5px;
+  background: var(--accent);
+}
+#castList button:hover {
+  color: #fff;
+}
+.verseBox {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 22px 0;
+}
+#acoustic .overline {
+  display: flex;
+  gap: 9px;
+}
+.verseBox .overline i {
+  width: 48px;
+}
+.verseBox .overline svg {
+  width: 22px;
+  height: 22px;
+}
+.verseBox .verse {
+  color: #fff5e3;
+  max-width: 24ch;
+  font: 400 clamp(25px, 2.95vw, 34px)/1.12 var(--serif);
+  letter-spacing: -0.019em;
+  min-height: 2.31em;
+  text-wrap: balance;
+  display: grid;
+  align-items: center;
+}
+.trackBox {
+  display: grid;
+  min-height: 42px;
+  place-items: center;
+}
+#acoustic .choices {
+  margin: 0;
+  padding: 3px;
+  background: #030d1d69;
+  border: 1px solid var(--stroke);
+  border-radius: 29px;
+  gap: 2px;
+}
+#acoustic .choices button {
+  min-width: 4.7em;
+  height: 34px;
+  font-size: 14px;
+}
+.cueChoice {
+  position: relative;
+  display: flex;
+  gap: 12px;
+  max-width: 100%;
+  align-items: center;
+}
+#cueNumber,
+.seek {
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  font-weight: 500;
+  color: #e5eafa;
+}
+#cueNumber {
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.cueChoice select {
+  display: block;
+  cursor: pointer;
+  min-width: 0;
+  width: 100%;
+  font:
+    500 14px/1.2 -apple-system,
+    sans-serif;
+  appearance: none;
+  background: #071528;
+  color: var(--paper);
+  padding: 11px 33px 11px 14px;
+  border: 1px solid var(--stroke);
+  border-radius: 9px;
+  text-overflow: ellipsis;
+}
+.cueChoice:after {
+  content: '';
+  position: absolute;
+  right: 15px;
+  top: calc(50% - 5px);
+  height: 6px;
+  width: 6px;
+  transform: rotate(45deg);
+  border-right: 1.5px solid var(--accent);
+  border-bottom: 1.5px solid var(--accent);
+  pointer-events: none;
+}
+.seek {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 17px 0 11px;
+}
+.seek span {
+  min-width: 3.1em;
+}
+.seek input {
+  appearance: none;
+  display: block;
+  flex: 1;
+  min-width: 30px;
+  height: 26px;
+  cursor: pointer;
+  background: linear-gradient(to right, #ffdfa5 var(--pos), #ffefda42 var(--pos)) center / 100% 3px
+    no-repeat;
+}
+.seek input::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  background: #ffe8b1;
+  border-radius: 50%;
+}
+.seek input::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  background: #ffe8b1;
+  border-radius: 50%;
+  border: 0;
+}
+.transport {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+.transport button {
+  height: 44px;
+  width: 44px;
+  border-radius: 50%;
+  color: var(--paper);
+}
+.transport button:hover {
+  background: #ffdfaa20;
+}
+.transport svg {
+  width: 24px;
+  height: 24px;
+}
+#auditionPlay {
+  height: 60px;
+  width: 60px;
+  background: linear-gradient(148deg, #fff1ce, #e6bd78);
+  color: #322215;
+  box-shadow: 0 3px 21px #e6b35a19;
+}
+#auditionPlay:hover {
+  background: #fff0c3;
+}
+#auditionPlay svg {
+  width: 27px;
+  height: 27px;
+}
+#acoustic .device {
+  max-width: 50ch;
+  font-size: 13px;
+  margin: 20px auto 0;
+  color: #ffdfa8;
+}
+@media (min-width: 761px) and (max-width: 910px) {
+  .performance {
+    padding: 26px 20px;
+  }
+  .stageCard {
+    grid-template-columns: 0.94fr 1fr;
+  }
+  .performer figcaption {
+    padding: 26px;
+  }
+  #castList button {
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  #acoustic {
+    padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+  }
+  .recordBox {
+    max-width: 490px;
+  }
+  .recordHeader {
+    margin-bottom: 16px;
+  }
+  .wordmark {
+    font-size: 28px;
+    gap: 7px;
+  }
+  .wordmark svg {
+    width: 25px;
+    height: 25px;
+  }
+  #fallbackLanguage button {
+    padding: 0 11px;
+    font-size: 12px;
+  }
+  .stageCard {
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+  }
+  .performer {
+    height: clamp(174px, min(69vw, 35vh), 317px);
+  }
+  .performer figcaption {
+    padding: 15px 20px;
+    gap: 4px;
+    background: linear-gradient(0deg, #030c1ae3, #0413275e 25%, transparent 48%);
+  }
+  #profession {
+    font-size: 9px;
+  }
+  #acoustic h2 {
+    font-size: 39px;
+  }
+  .performance {
+    min-height: 0;
+    padding: 19px 22px 20px;
+  }
+  #castList button {
+    font-size: 14px;
+    padding-bottom: 13px;
+    min-height: 31px;
+  }
+  .verseBox {
+    gap: 9px;
+    padding: 17px 0 13px;
+  }
+  .verseBox .verse {
+    font-size: 25px;
+    min-height: 2.45em;
+  }
+  .verseBox .overline svg {
+    width: 17px;
+    height: 17px;
+  }
+  .seek {
+    margin: 10px 0 6px;
+  }
+  .recordBox footer {
+    justify-content: center;
+    font-size: 12px;
+    padding-top: 16px;
+  }
+  .recordBox footer .desktop {
+    display: none;
+  }
+  #auditionPlay {
+    height: 51px;
+    width: 51px;
+  }
+  #acoustic .choices button {
+    min-width: 4.4em;
+    font-size: 13px;
+  }
+}
+@media (max-width: 400px) {
+  .wordmark {
+    font-size: 25px;
+  }
+  .wordmark svg {
+    width: 20px;
+    height: 20px;
+  }
+  #fallbackLanguage button {
+    padding: 0 9px;
+  }
+  .performance {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .cueChoice select {
+    font-size: 13px;
+  }
+}
+@media (max-width: 358px) {
+  .wordmark svg {
+    display: none;
+  }
+  .wordmark {
+    font-size: 22px;
+  }
+  #fallbackLanguage button {
+    padding: 0 7px;
+  }
+  #castList {
+    gap: 6px;
+  }
+  #castList button {
+    font-size: 13px;
+  }
+}
+@media (max-height: 710px) and (max-width: 760px) {
+  .performer {
+    height: clamp(158px, 32vh, 215px);
+  }
+  .recordHeader {
+    margin-bottom: 10px;
+  }
+  .recordBox footer {
+    padding-top: 10px;
+  }
+  .performance {
+    padding-top: 13px;
+    padding-bottom: 11px;
+  }
+  #acoustic .overline {
+    display: none;
+  }
+  .verseBox {
+    padding: 8px 0;
+    font-size: 22px;
+  }
+  .verseBox .verse {
+    font-size: 22px;
+  }
+  #acoustic h2 {
+    font-size: 34px;
+  }
+  .seek {
+    margin: 7px 0 4px;
+  }
+}
+@media (max-height: 540px) and (min-width: 552px) {
+  #acoustic {
+    padding: 10px 14px;
+  }
+  .recordBox {
+    max-width: min(100%, 890px);
+  }
+  .recordHeader {
+    margin-bottom: 9px;
+  }
+  .wordmark {
+    font-size: 25px;
+  }
+  .stageCard {
+    display: grid;
+    grid-template-columns: 43% 57%;
+  }
+  .performer {
+    height: auto;
+  }
+  .performer figcaption {
+    padding: 15px 17px;
+  }
+  #acoustic h2 {
+    font-size: 35px;
+  }
+  .performance {
+    padding: 13px 20px;
+    min-height: 238px;
+  }
+  #castList button {
+    font-size: 13px;
+    padding-bottom: 9px;
+    min-height: 24px;
+  }
+  #acoustic .overline {
+    display: none;
+  }
+  .verseBox {
+    padding: 7px 0;
+  }
+  .verseBox .verse {
+    font-size: 21px;
+  }
+  .recordBox footer {
+    padding-top: 7px;
+    font-size: 11px;
+  }
+  .seek {
+    margin: 4px 0;
+  }
+  .transport button {
+    width: 37px;
+    height: 37px;
+  }
+  #auditionPlay {
+    height: 41px;
+    width: 41px;
+  }
+  #acoustic .choices button {
+    height: 30px;
+    min-width: 52px;
+    font-size: 13px;
+  }
+  .cueChoice select {
+    padding-block: 8px;
+  }
+}

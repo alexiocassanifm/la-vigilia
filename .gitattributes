@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.xz binary
+*.npz binary
+*.bin binary
+*.deflate binary
+*.png binary
+*.webp binary
+*.jpg binary
+*.mp4 binary
+*.mp3 binary
+*.m4a binary
+world.json -text
+cycles.json -diff
+village/vendor/three/* -text -whitespace linguist-vendored

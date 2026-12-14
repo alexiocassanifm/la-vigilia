@@ -1,0 +1,27 @@
+{
+  "Nora": {
+    "first": "Hi! I’m Nora. I deliver the mail!",
+    "back": "Oh, it’s so good to see you again!",
+    "snow": "Oh, hi! Look at the size of those snowflakes!",
+    "wish": "Hey, have you written to Santa yet?",
+    "reply": "Well, hello to you too!",
+    "bag": "Hi! My bag’s full of Christmas wishes.",
+    "eve": "Merry Christmas to you too!",
+    "onway": "Your letter? I’ll pick it up on my rounds!",
+    "got": "Here it is! I’ll take it straight to Santa.",
+    "sent": "It’s arrived! Santa’s got your letter.",
+    "hello": "Hi there!"
+  },
+  "Timo": {
+    "first": "Hello! I’m Timo, the lamplighter.",
+    "back": "Well, look who’s back!",
+    "snow": "Hi there! How do you like all this snow?",
+    "lights": "Evening! Do you like my lights?",
+    "reply": "Oh, hello to you too!",
+    "path": "Here, let me light the way.",
+    "eve": "Merry Christmas to you too!",
+    "oven": "Can you smell those cookies baking?",
+    "tree": "See that star, way up there?",
+    "moon": "Oh, look! The moon’s come out!"
+  }
+}
